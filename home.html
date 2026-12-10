@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YTHub — Bosh Sahifa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="home.html" class="logo">
+                <span class="logo-icon">▶</span>
+                <span>YT<strong>Hub</strong></span>
+            </a>
+            <nav class="nav-links">
+                <a href="home.html" class="active">Bosh sahifa</a>
+                <a href="trading.html">Treyding & Moliya</a>
+                <a href="global.html">Global Top</a>
+                <a href="uzbekistan.html">O'zbekiston Segmenti</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>YouTube Trend & Trading Platformasi</h1>
+            <p>Kerakli bo'limni tanlang va eng ko'p ko'rilgan videolarni ko'ring.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="category-cards">
+            <a href="trading.html" class="cat-card">
+                <div class="cat-icon">📈</div>
+                <h2>Treyding & Moliya</h2>
+                <p>Texnik tahlil, kripto, forex va bozor sharhlari darslari.</p>
+                <span class="cat-link">Oynaga o'tish →</span>
+            </a>
+
+            <a href="global.html" class="cat-card">
+                <div class="cat-icon">🌍</div>
+                <h2>Global Top</h2>
+                <p>Dunyo bo'yicha eng ko'p ko'rilgan kanallar va rekord videolar.</p>
+                <span class="cat-link">Oynaga o'tish →</span>
+            </a>
+
+            <a href="uzbekistan.html" class="cat-card">
+                <div class="cat-icon">🇺🇿</div>
+                <h2>O'zbekiston Segmenti</h2>
+                <p>O'zbek YouTube olamidagi mashhur loyihalar va trendlar.</p>
+                <span class="cat-link">Oynaga o'tish →</span>
+            </a>
+        </div>
+
+        <div class="section-header">
+            <h2>Haftaning Eng Zo'r Videolari</h2>
+        </div>
+
+        <div class="video-grid">
+            <div class="video-card" data-video-id="dQw4w9WgXcQ">
+                <div class="thumbnail">
+                    <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Treyding darsi">
+                    <span class="badge">Treyding</span>
+                    <span class="views">1.2M ko'rish</span>
+                </div>
+                <div class="video-info">
+                    <h3>Texnik tahlil asoslari: Bozor trendini aniqlash</h3>
+                    <p class="channel-name">Pro Trader UZ</p>
+                </div>
+            </div>
+
+            <div class="video-card" data-video-id="0e3GPea1Tyg">
+                <div class="thumbnail">
+                    <img src="https://img.youtube.com/vi/0e3GPea1Tyg/hqdefault.jpg" alt="Global Top">
+                    <span class="badge">Global Top</span>
+                    <span class="views">650M+ ko'rish</span>
+                </div>
+                <div class="video-info">
+                    <h3>Eng yuqori oxvatga ega rekord videolar to'plami</h3>
+                    <p class="channel-name">Global Top</p>
+                </div>
+            </div>
+
+            <div class="video-card" data-video-id="jNQXAC9IVRw">
+                <div class="thumbnail">
+                    <img src="https://img.youtube.com/vi/jNQXAC9IVRw/hqdefault.jpg" alt="UZ Trend">
+                    <span class="badge">UZ Trend</span>
+                    <span class="views">4.5M ko'rish</span>
+                </div>
+                <div class="video-info">
+                    <h3>O'zbekiston YouTube segmentidagi mashhur loyihalar</h3>
+                    <p class="channel-name">UZ Media</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal" id="videoModal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <div class="iframe-container">
+                <iframe id="youtubePlayer" src="" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 YTHub — YouTube Trend & Trading Platformasi.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Top — YTHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="home.html" class="logo">
+                <span class="logo-icon">▶</span>
+                <span>YT<strong>Hub</strong></span>
+            </a>
+            <nav class="nav-links">
+                <a href="home.html">Bosh sahifa</a>
+                <a href="trading.html">Treyding & Moliya</a>
+                <a href="global.html" class="active">Global Top</a>
+                <a href="uzbekistan.html">O'zbekiston Segmenti</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-banner global-banner">
+        <div class="container">
+            <h1>🌍 Global Top (Eng ko'p ko'rilganlar)</h1>
+            <p>Dunyo miqyosida milliardlab ko'rishlar va rekord oxvat yig'gan kanallar hamda videolar.</p>
+            <div class="search-box center-search">
+                <input type="text" id="searchInput" placeholder="Global video yoki kanalni qidiring...">
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="video-grid" id="videoGrid">
+            <div class="video-card" data-video-id="0e3GPea1Tyg">
+                <div class="thumbnail">
+                    <img src="https://img.youtube.com/vi/0e3GPea1Tyg/hqdefault.jpg" alt="MrBeast">
+                    <span class="badge">Rekord Oxvat</span>
+                    <span class="views">650M+ ko'rish</span>
+                </div>
+                <div class="video-info">
+                    <h3>MrBeast — Eng yuqori oxvatga ega chellenjlar to'plami</h3>
+                    <p class="channel-name">MrBeast • 529M+ obunachi</p>
+                </div>
+            </div>
+
+            <div class="video-card" data-video-id="XqZsoesa55w">
+                <div class="thumbnail">
+                    <img src="https://img.youtube.com/vi/XqZsoesa55w/hqdefault.jpg" alt="Global Hit">
+                    <span class="badge">Global Hit</span>
+                    <span class="views">15B+ ko'rish</span>
+                </div>
+                <div class="video-info">
+                    <h3>YouTube tarixidagi eng ko'p ko'rilgan videolar reytingi</h3>
+                    <p class="channel-name">Global Charts • 2026</p>
+                </div>
+            </div>
+        </div>
+
+        <section class="top-channels-section">
+            <h2>Dunyo Bo'yicha Eng Katta Oxvatga Ega Kanallar</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Kanal nomi</th>
+                            <th>Yo'nalishi</th>
+                            <th>Umumiy ko'rishlar (Oxvat)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td><strong>T-Series</strong></td>
+                            <td>Musiqa & Kino</td>
+                            <td>~367 milliard</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td><strong>Cocomelon</strong></td>
+                            <td>Bolalar kontenti</td>
+                            <td>~230+ milliard</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td><strong>SET India</strong></td>
+                            <td>Ko'ngilochar TV</td>
+                            <td>~195+ milliard</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td><strong>KIMPRO</strong></td>
+                            <td>Shorts & Ko'ngilochar</td>
+                            <td>~158 milliard</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td><strong>MrBeast</strong></td>
+                            <td>Shou & Chellenjlar</td>
+                            <td>~149+ milliard</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- Video Modal -->
+    <div class="modal" id="videoModal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <div class="iframe-container">
+                <iframe id="youtubePlayer" src="" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 YTHub — Global Top Reytingi.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

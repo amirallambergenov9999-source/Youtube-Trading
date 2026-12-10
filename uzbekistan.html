@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O'zbekiston Segmenti — YTHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="home.html" class="logo">
+                <span class="logo-icon">▶</span>
+                <span>YT<strong>Hub</strong></span>
+            </a>
+            <nav class="nav-links">
+                <a href="home.html">Bosh sahifa</a>
+                <a href="trading.html">Treyding & Moliya</a>
+                <a href="global.html">Global Top</a>
+                <a href="uzbekistan.html" class="active">O'zbekiston Segmenti</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-banner uz-banner">
+        <div class="container">
+            <h1>🇺🇿 O'zbekiston Segmenti</h1>
+            <p>O'zbekiston YouTube olamidagi eng mashhur shoular, podkastlar, musiqa va biznes loyihalar.</p>
+            <div class="search-box center-search">
+                <input type="text" id="searchInput" placeholder="O'zbekcha video yoki kanalni qidiring...">
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="video-grid" id="videoGrid">
+            <div class="video-card" data-video-id="jNQXAC9IVRw">
+                <div class="thumbnail">
+                    <img src="https://img.youtube.com/vi/jNQXAC9IVRw/hqdefault.jpg" alt="UZ Trend">
+                    <span class="badge">UZ Trend</span>
+                    <span class="views">4.5M ko'rish</span>
+                </div>
+                <div class="video-info">
+                    <h3>O'zbekiston YouTube segmentida eng ko'p ko'rilgan loyihalar</h3>
+                    <p class="channel-name">UZ Media Top • 2026</p>
+                </div>
+            </div>
+
+            <div class="video-card" data-video-id="dQw4w9WgXcQ">
+                <div class="thumbnail">
+                    <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Biznes Podkast">
+                    <span class="badge">Podkast</span>
+                    <span class="views">1.8M ko'rish</span>
+                </div>
+                <div class="video-info">
+                    <h3>O'zbekistonlik tadbirkorlar va treyderlar bilan katta suhbat</h3>
+                    <p class="channel-name">Toshkent Business Hub • 2026</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Video Modal -->
+    <div class="modal" id="videoModal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <div class="iframe-container">
+                <iframe id="youtubePlayer" src="" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 YTHub — O'zbekiston YouTube Segmenti.</p>

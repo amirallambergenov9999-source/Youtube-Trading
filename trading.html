@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treyding & Moliya — YTHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="home.html" class="logo">
+                <span class="logo-icon">▶</span>
+                <span>YT<strong>Hub</strong></span>
+            </a>
+            <nav class="nav-links">
+                <a href="home.html">Bosh sahifa</a>
+                <a href="trading.html" class="active">Treyding & Moliya</a>
+                <a href="global.html">Global Top</a>
+                <a href="uzbekistan.html">O'zbekiston Segmenti</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-banner trading-banner">
+        <div class="container">
+            <h1>📈 Treyding & Moliya</h1>
+            <p>Kriptovalyuta, Forex, fond bozori va risk menejment bo'yicha eng foydali video darslar.</p>
+            <div class="search-box center-search">
+                <input type="text" id="searchInput" placeholder="Treyding mavzusini qidiring...">
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="video-grid" id="videoGrid">
+            <div class="video-card" data-video-id="dQw4w9WgXcQ">
+                <div class="thumbnail">
+                    <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Texnik tahlil">
+                    <span class="badge">Texnik Tahlil</span>
+                    <span class="views">1.2M ko'rish</span>
+                </div>
+                <div class="video-info">
+                    <h3>Texnik tahlil asoslari: Bozor trendini qanday aniqlash mumkin?</h3>
+                    <p class="channel-name">Pro Trader UZ • 2026</p>
+                </div>
+            </div>
+
+            <div class="video-card" data-video-id="M7lc1UVf-VE">
+                <div class="thumbnail">
+                    <img src="https://img.youtube.com/vi/M7lc1UVf-VE/hqdefault.jpg" alt="Risk menejment">
+                    <span class="badge">Risk Menejment</span>
+                    <span class="views">840K ko'rish</span>
+                </div>
+                <div class="video-info">
+                    <h3>Risk menejment qoidalari: Depozitni himoya qilish strategiyasi</h3>
+                    <p class="channel-name">Crypto & Forex Tahlil • 2026</p>
+                </div>
+            </div>
+
+            <div class="video-card" data-video-id="aqz-KE-bpKQ">
+                <div class="thumbnail">
+                    <img src="https://img.youtube.com/vi/aqz-KE-bpKQ/hqdefault.jpg" alt="Smart Money">
+                    <span class="badge">Smart Money</span>
+                    <span class="views">530K ko'rish</span>
+                </div>
+                <div class="video-info">
+                    <h3>TradingView indikatorlari va shamchalar (Candlestick) tahlili</h3>
+                    <p class="channel-name">Smart Money Academy • 2026</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Video Modal -->
+    <div class="modal" id="videoModal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <div class="iframe-container">
+                <iframe id="youtubePlayer" src="" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 YTHub — Treyding videolari faqat o'quv maqsadida joylangan.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
